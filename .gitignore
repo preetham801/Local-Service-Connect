@@ -1,0 +1,29 @@
+/out/
+/build/
+/target/
+*.class
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Local environment and secret configuration
+.env
+.env.*
+secrets/
+local-config.*
+*.local.properties
+*.pem
+*.key
+*.secret
+*.credentials
+credentials.*
+
+# Logs and operating system metadata
+*.log
+.DS_Store
+Thumbs.db
